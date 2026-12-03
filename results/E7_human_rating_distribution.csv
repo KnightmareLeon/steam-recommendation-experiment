@@ -1,0 +1,4 @@
+method,% rated 0,% rated 1,% rated 2,% rated 3,% rated >= 2,mean,std,n_ratings
+Global SBERT KNN,20.4,28.0,26.3,25.3,51.6,1.565,1.078,750
+Hybrid clustering (SBERT + genres + tags),17.9,27.7,31.6,22.8,54.4,1.593,1.028,750
+TF-IDF KNN,15.5,22.7,29.7,32.1,61.9,1.785,1.059,750

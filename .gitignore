@@ -1,0 +1,12 @@
+# Dataset files (large; the raw data is available from the Kaggle source)
+games.json
+df_clean.pkl
+
+# Editor and environment
+.vscode/
+.venv/
+
+results/cache/
+results/human_eval/rating_key_DO_NOT_SHARE.csv
+__pycache__/
+.ipynb_checkpoints/
